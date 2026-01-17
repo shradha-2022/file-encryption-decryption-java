@@ -1,16 +1,50 @@
-Do you wish to convert your music to a form in which others cannot listen it? 
-Do you wish to convert your movies to a form in which others cannot watch them? 
-Do you wish to convert your documents to a form in which others cannot read them? 
-Do you wish to convert your executable files to a form in which others cannot execute them?
+🔐 File Encryption and Decryption Application (Java)
 
-If your answer to any of the above questions is  "YES"  then this software is definitely for you. 
+This application enables secure encryption and decryption of files such as videos, audio files, documents, PDFs, images, and executable files to prevent unauthorized access.
 
-With this software you can perform ENCRYPTION and encrypt your video files, audio files, text files, executable files, pdf, or any other file of your choice. 
-This way, without your password, files such as movies,music, pdf, documents, images, etc. won't open. Executable files will no longer be in a state to be executed. 
+The encrypted files cannot be opened, viewed, or executed without the correct password. Using the same password, files can be safely decrypted back to their original form.
 
-Would you like to have your encrypted files back in the form they used to be?
+🚀 Key Features
 
-Don't worry. It is also other way around. With the password you had used for encryption you can perform DECRYPTION and convert your files back to their original form.
-Moreover, the application does NOT store your passwords.  Instead it uses SHA-512 hashing algorithm to verify the password.
+Encrypts any file type (audio, video, documents, executables, images, PDFs)
 
-Demonstration of the application available at: https://youtu.be/rt5jLN4jJ_U
+Prevents unauthorized file access and execution
+
+Password-based encryption and decryption
+
+No password storage – ensures privacy and security
+
+Simple and user-friendly interface
+
+🔒 Security Implementation
+
+Password verification using SHA-512 hashing algorithm
+
+Ensures password integrity without storing sensitive credentials
+
+Protects data against unauthorized access
+
+🛠️ Technologies Used
+
+Java
+
+Java Cryptography API
+
+SHA-512 Hashing
+
+File Handling
+
+📌 Use Cases
+
+Secure personal files
+
+Data protection and privacy
+
+Cybersecurity learning project
+
+File confidentiality enforcement
+
+▶️ Demo
+
+Application demonstration available at:
+https://youtu.be/rt5jLN4jJ_U
